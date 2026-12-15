@@ -1,7 +1,6 @@
 # Olá, meu nome é Ronald!
 
 Sou um estudante de letras inglês que tá tentando programar, pelo menos um pouquinho!
-![Meu GIF](./<div class="tenor-gif-embed" data-postid="4280214517394111861" data-share-method="host" data-aspect-ratio="1.36813" data-width="100%"><a href="https://tenor.com/view/spongebob-squarepants-spongebob-think-thinking-gif-4280214517394111861">Spongebob Squarepants Think GIF</a>from <a href="https://tenor.com/search/spongebob+squarepants-gifs">Spongebob Squarepants GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>)
 
  Atualmente fazendo projetos no **Programa Trilhas**
  Aprimorando conhecimentos em front-end
