@@ -14,7 +14,7 @@ Git e GitHub
 Microsoft Word e Excel
 Canva
 
-### Atualmente estudando
+## Atualmente estudando
 
 Desenvolvimento Front-End
 
@@ -22,7 +22,7 @@ Lógica de programação
 
 Inglês e linguística
 
-#### Projetos do Programa Trilhas
+## Projetos do Programa Trilhas
 
 | **[PORTFOLIO-TRILHAS]** | Esse foi o primeiro desafio que eu fiz no trilhas, mesmo ainda perdido, consegui me virar e criar até que uma aba interessante pro meu perfil.
 | **[Trilhas---Desafio-2]** |Nesse já foi mais complexo, não por conta do trabalho em dupla, mas por conta do projeto, que exigiu mais do que o outro, admito que tive que rever varias vezes algumas aulas para entender.
